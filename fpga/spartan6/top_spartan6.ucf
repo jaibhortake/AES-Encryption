@@ -1,0 +1,17 @@
+## Spartan-6 trainer kit constraints for top_spartan6 (Xilinx ISE 14.7)
+## !! The LOC values below are PLACEHOLDERS - replace every "P??" with the pin
+## !! numbers from YOUR kit's user manual / schematic before implementing.
+NET "clk"      LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "clk"      TNM_NET = "sys_clk";
+TIMESPEC "TS_sys_clk" = PERIOD "sys_clk" 100 ns HIGH 50%;   # 10 MHz; 20 ns for 50 MHz
+NET "rst_btn"  LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "uart_rx"  LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "uart_tx"  LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<0>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<1>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<2>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<3>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<4>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<5>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<6>"   LOC = "P??" | IOSTANDARD = LVCMOS33;
+NET "led<7>"   LOC = "P??" | IOSTANDARD = LVCMOS33;

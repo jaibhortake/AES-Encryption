@@ -1,0 +1,14 @@
+build/
+*.vcd
+*.vvp
+__pycache__/
+# Xilinx ISE / Vivado project outputs
+*.bit
+*.ngc
+*.ncd
+*.jou
+*.log
+.Xil/
+*.runs/
+*.cache/
+*.hw/

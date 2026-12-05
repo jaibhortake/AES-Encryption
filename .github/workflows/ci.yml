@@ -1,0 +1,14 @@
+name: simulate
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          pip install cryptography
+      - name: Run testbenches (FIPS-197, AES-CCM, UART top-level)
+        run: make test
